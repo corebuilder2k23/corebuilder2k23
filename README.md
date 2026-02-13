@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Welcome to My GitHub Profile!
 
-<!--
-**corebuilder2k23/corebuilder2k23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Data Analyst passionate about blockchain analytics and data visualization. I thrive at the intersection of technology and insight, leveraging data to bring value to blockchain and crypto projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 Multilingual
+- **Arabic**
+- **French**
+- **English**
+- **Italian**
+
+## 🛠 Skills & Tools
+
+- **Blockchain Analytics:** Ice Open Network, Pi Network, CoreDAO
+- **Data Visualization:** Excel (Advanced)
+- **Programming Languages:** Python (Beginner), Java (Beginner)
+
+## 🚀 Interests
+
+- Blockchain Data Analysis
+- Cryptocurrency & DeFi Analytics
+- Data Visualization & Business Intelligence
+
+## 📚 Learning & Growth
+
+Currently focusing on:
+- Python for data analysis and blockchain applications
+- Java for expanding overall programming capabilities
+
+---
+
+## 📫 Connect with Me
+
+- **Email:** calimero11026@gmail.com
+- **X/Twitter:** [@corebuildertn](https://twitter.com/corebuildertn)
+- **GitHub Username:** corebuilder2k23
+
+---
+
+Feel free to check out my repositories, connect, or reach out if you share similar interests or want to collaborate on blockchain and data projects!
+
+*Last updated: February 2026*
